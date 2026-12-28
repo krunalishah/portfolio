@@ -1,0 +1,59 @@
+{
+  "earth": {
+    "name": "Earth",
+    "short": "Architecture for life on the ground",
+    "text": "Buildings shaped by the people who use them: a museum, a historic preservation project and a safety system for emergency responders.",
+    "projects": [
+      {
+        "title": "Four Freedoms Museum",
+        "text": "A museum shaped around Roosevelt’s Four Freedoms",
+        "image": "a/ff14.jpg",
+        "link": "#four-freedoms"
+      },
+      {
+        "title": "James Street Commons",
+        "text": "Historic and modern architecture, interlocked",
+        "image": "a/js11.jpg",
+        "link": "#james-street"
+      },
+      {
+        "title": "AR for Emergency Responders",
+        "text": "Sensors and AR maps for safer buildings",
+        "image": "a/arcover.jpg",
+        "link": "#ar-responders"
+      }
+    ]
+  },
+  "moon": {
+    "name": "Moon",
+    "short": "Bases sustained by lunar resources",
+    "text": "A base that grows in phases, supported by the resources it extracts and the industries it hosts.",
+    "projects": [
+      {
+        "title": "Lunar Propellant Base",
+        "text": "A Moon base that grows by making fuel",
+        "image": "a/lunar15.jpg",
+        "link": "#lunar-base"
+      }
+    ]
+  },
+  "transit": {
+    "name": "Transit",
+    "short": "Habitats for the journey between worlds",
+    "text": "Life aboard on the way to somewhere else, designed around the psychological well-being of the crew.",
+    "projects": [
+      {
+        "title": "Long Duration Mission",
+        "text": "Habitat design for astronauts’ well-being",
+        "image": "a/ldm04.jpg",
+        "link": "#long-duration"
+      }
+    ]
+  },
+  "mars": {
+    "name": "Mars",
+    "short": "The next destination",
+    "text": "The farthest stop on the route, and the next place to design for.",
+    "projects": []
+  }
+}
